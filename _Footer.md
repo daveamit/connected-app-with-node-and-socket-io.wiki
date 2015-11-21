@@ -1,0 +1,1 @@
+For technical blogs and adventures like this please visit [Odd code](https://oddcode.daveamit.com/)
