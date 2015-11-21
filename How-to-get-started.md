@@ -1,4 +1,3 @@
-## How to get started
 First of all you'll have to clone the repository using
 
     git clone git@github.com:daveamit/connected-app-with-node-and-socket-io.git
